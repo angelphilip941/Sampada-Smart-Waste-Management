@@ -20,7 +20,7 @@ I worked on ESP32 programming and hardware integration, including:
 - DHT11
 - Relay Module
 
-##Project Status
+## Project Status
 
 Successfully developed and integrated the hardware components.
 
